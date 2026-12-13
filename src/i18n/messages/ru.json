@@ -53,6 +53,21 @@
     "technologies": "Примеры технологий"
   },
   "contacts": { "address": "Адрес", "map": "Карта", "mapLabel": "Карта: расположение уточняется" },
+  "contactForm": {
+    "title": "Задать вопрос",
+    "name": "Имя",
+    "email": "Email",
+    "message": "Сообщение",
+    "submit": "Проверить форму",
+    "note": "Форма только проверяет заполнение. Данные никуда не отправляются и не сохраняются.",
+    "success": "Форма заполнена корректно. Отправка обращений пока недоступна",
+    "errors": {
+      "nameRequired": "Введите имя",
+      "emailRequired": "Введите email",
+      "emailInvalid": "Введите email в формате name@example.com",
+      "messageRequired": "Введите сообщение"
+    }
+  },
   "projects": {
     "provisional": "Категории предварительные.",
     "filterLabel": "Фильтр по категориям проектов",

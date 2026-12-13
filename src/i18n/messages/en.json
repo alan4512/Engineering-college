@@ -53,6 +53,21 @@
     "technologies": "Example technologies"
   },
   "contacts": { "address": "Address", "map": "Map", "mapLabel": "Map: location to be confirmed" },
+  "contactForm": {
+    "title": "Ask a question",
+    "name": "Name",
+    "email": "Email",
+    "message": "Message",
+    "submit": "Check the form",
+    "note": "The form only checks that it is filled in correctly. Nothing is sent or saved.",
+    "success": "The form is filled in correctly. Sending messages is not available yet",
+    "errors": {
+      "nameRequired": "Enter your name",
+      "emailRequired": "Enter your email",
+      "emailInvalid": "Enter an email in the format name@example.com",
+      "messageRequired": "Enter your message"
+    }
+  },
   "projects": {
     "provisional": "Categories are provisional.",
     "filterLabel": "Filter projects by category",

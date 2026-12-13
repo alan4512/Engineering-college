@@ -1,3 +1,4 @@
+import ContactForm from '../components/ContactForm'
 import InfoCard from '../components/InfoCard'
 import PageIntro from '../components/PageIntro'
 import Placeholder from '../components/Placeholder'
@@ -28,6 +29,10 @@ export default function ContactsPage() {
             </div>
           </InfoCard>
         </ul>
+      </section>
+
+      <section className="page-section">
+        <ContactForm />
       </section>
     </>
   )
