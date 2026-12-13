@@ -22,6 +22,7 @@
   "actions": {
     "apply": "Apply",
     "toContacts": "Go to contacts",
+    "toFaq": "Frequently asked questions",
     "toHome": "Go to home page",
     "allTechnologies": "All technologies",
     "allProjects": "All projects",

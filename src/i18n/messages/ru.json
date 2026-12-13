@@ -22,6 +22,7 @@
   "actions": {
     "apply": "Поступить",
     "toContacts": "Перейти к контактам",
+    "toFaq": "Частые вопросы",
     "toHome": "На главную",
     "allTechnologies": "Все технологии",
     "allProjects": "Все проекты",

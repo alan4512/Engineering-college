@@ -33,9 +33,14 @@ export default function AdmissionPage() {
         <p>
           <Text value={page.cta.text} />
         </p>
-        <LocalizedLink className="button button-primary" to="/contacts">
-          {messages.actions.toContacts}
-        </LocalizedLink>
+        <div className="page-cta-actions">
+          <LocalizedLink className="button button-primary" to="/#faq">
+            {messages.actions.toFaq}
+          </LocalizedLink>
+          <LocalizedLink className="button button-secondary" to="/contacts">
+            {messages.actions.toContacts}
+          </LocalizedLink>
+        </div>
       </section>
     </>
   )

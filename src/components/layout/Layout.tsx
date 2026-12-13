@@ -12,14 +12,19 @@ type LayoutProps = {
 }
 
 export default function Layout({ children }: LayoutProps) {
-  const { pathname } = useLocation()
+  const { pathname, hash } = useLocation()
   const pagePath = stripLanguage(pathname)
   const messages = useMessages()
 
   // A new page starts at the top; switching only the language keeps the position.
   useEffect(() => {
+    if (hash) {
+      // Links such as /ru/#faq: scroll to the target once the page has rendered.
+      document.getElementById(decodeURIComponent(hash.slice(1)))?.scrollIntoView({ behavior: 'instant' })
+      return
+    }
     window.scrollTo({ top: 0, behavior: 'instant' })
-  }, [pagePath])
+  }, [pagePath, hash])
 
   return (
     <>
