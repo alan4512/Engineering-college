@@ -30,6 +30,9 @@
   },
   "news": {
     "types": { "news": "News", "event": "Event" },
+    "filterLabel": "Filter by type",
+    "empty": "There are no items yet",
+    "filters": { "news": "News", "event": "Events" },
     "notFoundTitle": "Item not found",
     "notFoundLead": "There is no such news item or event. The address may contain a typo."
   },
@@ -50,5 +53,10 @@
     "technologies": "Example technologies"
   },
   "contacts": { "address": "Address", "map": "Map", "mapLabel": "Map: location to be confirmed" },
-  "projects": { "provisional": "Categories are provisional." }
+  "projects": {
+    "provisional": "Categories are provisional.",
+    "filterLabel": "Filter projects by category",
+    "empty": "There are no projects in this category yet"
+  },
+  "filters": { "all": "All" }
 }
