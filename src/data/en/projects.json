@@ -9,19 +9,25 @@
       "id": "example-project-1",
       "title": "Example project 1",
       "description": "A demo card. It shows what a student project will look like in the gallery.",
-      "imageAlt": "Placeholder: the project image will appear later"
+      "imageAlt": "Placeholder: the project image will appear later",
+      "goal": "Example goal: to show what a web application for keeping a list of study tasks could look like.",
+      "features": ["Example feature: adding a task","Example feature: marking a task as done","Example feature: searching the list"]
     },
     {
       "id": "example-project-2",
       "title": "Example project 2",
       "description": "A demo card. Real projects are published only after authorship is confirmed.",
-      "imageAlt": "Placeholder: the project image will appear later"
+      "imageAlt": "Placeholder: the project image will appear later",
+      "goal": "Example goal: to show what a mobile application with a personal schedule could look like.",
+      "features": ["Example feature: weekly schedule view","Example feature: reminders","Example feature: working without a network connection"]
     },
     {
       "id": "example-project-3",
       "title": "Example project 3",
       "description": "A demo card. The title, description and image are examples, not information about real work.",
-      "imageAlt": "Placeholder: the project image will appear later"
+      "imageAlt": "Placeholder: the project image will appear later",
+      "goal": "Example goal: to show what a small tool that simplifies repetitive work with files could look like.",
+      "features": ["Example feature: renaming a group of files","Example feature: previewing changes","Example feature: a report of completed actions"]
     }
   ]
 }

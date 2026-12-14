@@ -9,6 +9,7 @@ import HomePage from './pages/HomePage'
 import NewsDetailsPage from './pages/NewsDetailsPage'
 import NewsPage from './pages/NewsPage'
 import NotFoundPage from './pages/NotFoundPage'
+import ProjectDetailsPage from './pages/ProjectDetailsPage'
 import ProjectsPage from './pages/ProjectsPage'
 import TeachersPage from './pages/TeachersPage'
 import TechnologiesPage from './pages/TechnologiesPage'
@@ -25,6 +26,7 @@ export default function App() {
         <Route path="teachers" element={<TeachersPage />} />
         <Route path="careers" element={<CareersPage />} />
         <Route path="projects" element={<ProjectsPage />} />
+        <Route path="projects/:id" element={<ProjectDetailsPage />} />
         <Route path="news" element={<NewsPage />} />
         <Route path="news/:id" element={<NewsDetailsPage />} />
         <Route path="admission" element={<AdmissionPage />} />

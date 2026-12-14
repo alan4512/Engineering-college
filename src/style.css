@@ -2525,3 +2525,37 @@ textarea.form-control {
     grid-template-columns: minmax(0, 1fr);
   }
 }
+
+/* ==========================================================================
+   Project details page
+   ========================================================================== */
+
+.project-meta-label {
+  color: var(--color-text-muted);
+  font-size: 0.88rem;
+}
+
+.project-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr);
+  align-items: start;
+  gap: 24px;
+  margin-bottom: 16px;
+}
+
+.project-figure {
+  border: 1px solid var(--color-line);
+  border-radius: var(--radius-card);
+  box-shadow: var(--shadow-soft);
+}
+
+.project-facts {
+  display: grid;
+  gap: 16px;
+}
+
+@media (max-width: 900px) {
+  .project-layout {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

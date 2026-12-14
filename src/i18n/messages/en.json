@@ -70,6 +70,13 @@
     }
   },
   "projects": {
+    "details": "Details",
+    "back": "Back to all projects",
+    "category": "Category",
+    "goal": "Project goal",
+    "features": "Main features",
+    "technologies": "Technologies used",
+    "demoNote": "This is a demo example: the goal, features and technologies do not describe a real project.",
     "provisional": "Categories are provisional.",
     "filterLabel": "Filter projects by category",
     "empty": "There are no projects in this category yet"

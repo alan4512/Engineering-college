@@ -1,5 +1,6 @@
 import { useLocation } from 'react-router-dom'
 import { findNewsItem } from '../../data/news'
+import { findProject } from '../../data/projects'
 import { useLanguage } from '../../i18n/LanguageContext'
 import { stripLanguage } from '../../i18n/languages'
 import { useMessages } from '../../i18n/messages'
@@ -31,12 +32,20 @@ function useCrumbs(): Crumb[] | null {
     return [home, { key: section.key, label: sectionLabel }]
   }
 
+  const parent: Crumb = { key: section.key, label: sectionLabel, to: section.to }
+
+  // An unknown project is a 404 page, which has no breadcrumbs (FR-07).
+  if (section.key === 'projects') {
+    const project = findProject(language, segments[1])
+    return project ? [home, parent, { key: 'item', label: project.title }] : null
+  }
+
   if (section.key !== 'news') return null
 
   const item = findNewsItem(language, segments[1])
   return [
     home,
-    { key: section.key, label: sectionLabel, to: section.to },
+    parent,
     { key: 'item', label: item ? item.title : messages.news.notFoundTitle },
   ]
 }
