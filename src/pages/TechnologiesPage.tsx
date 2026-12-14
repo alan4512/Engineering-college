@@ -1,6 +1,6 @@
-import InfoCard from '../components/InfoCard'
 import PageIntro from '../components/PageIntro'
-import Placeholder from '../components/Placeholder'
+import SectionHeading from '../components/SectionHeading'
+import TechnologyMap from '../components/TechnologyMap'
 import Text from '../components/Text'
 import { getPageContent } from '../data/pages'
 import { getTechnologies } from '../data/technologies'
@@ -14,22 +14,23 @@ export default function TechnologiesPage() {
   usePageTitle(messages.nav.technologies)
 
   const page = getPageContent(language).technologies
+  const { categories } = getTechnologies(language)
 
   return (
     <>
       <PageIntro {...page.intro} />
 
-      <section className="page-section" aria-label={page.listLabel.text}>
-        <ul className="info-grid">
-          {getTechnologies(language).groups.map((group) => (
-            <InfoCard key={group.id} title={group.title}>
-              <p className="info-card-text">
-                <Text value={group.description} />
-              </p>
-              <Placeholder />
-            </InfoCard>
-          ))}
-        </ul>
+      <section className="page-section" aria-labelledby="technology-map-title">
+        <SectionHeading
+          id="technology-map-title"
+          eyebrow={page.map.eyebrow}
+          title={page.map.title}
+          intro={page.map.intro}
+        />
+        <p className="tech-notice">
+          <Text value={page.map.notice} />
+        </p>
+        <TechnologyMap categories={categories} />
       </section>
     </>
   )

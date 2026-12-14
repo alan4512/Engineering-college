@@ -74,5 +74,6 @@
     "filterLabel": "Filter projects by category",
     "empty": "There are no projects in this category yet"
   },
+  "technologies": { "categories": "Choose an area", "examples": "Example technologies" },
   "filters": { "all": "All" }
 }

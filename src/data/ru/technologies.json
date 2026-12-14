@@ -11,5 +11,217 @@
       "description": "Среды разработки, системы контроля версий и другие инструменты инженера."
     }
   ],
-  "items": []
+  "items": [],
+  "categories": [
+    {
+      "id": "frontend",
+      "icon": "browser",
+      "title": "Frontend-разработка",
+      "description": "Всё, что пользователь видит в браузере и с чем взаимодействует.",
+      "examples": [
+        {
+          "id": "html",
+          "icon": "html",
+          "name": "HTML",
+          "purpose": "Задаёт структуру и содержимое веб-страницы."
+        },
+        {
+          "id": "css",
+          "icon": "css",
+          "name": "CSS",
+          "purpose": "Отвечает за внешний вид: цвета, сетки и адаптацию под экраны."
+        },
+        {
+          "id": "javascript",
+          "icon": "javascript",
+          "name": "JavaScript",
+          "purpose": "Делает страницы интерактивными."
+        },
+        {
+          "id": "typescript",
+          "icon": "typescript",
+          "name": "TypeScript",
+          "purpose": "Добавляет в JavaScript типы, помогая находить ошибки до запуска."
+        },
+        {
+          "id": "react",
+          "icon": "react",
+          "name": "React",
+          "purpose": "Библиотека для построения интерфейсов из переиспользуемых компонентов."
+        }
+      ]
+    },
+    {
+      "id": "backend",
+      "icon": "server",
+      "title": "Backend-разработка",
+      "description": "Серверная часть: логика приложения, обработка запросов и работа с данными.",
+      "examples": [
+        {
+          "id": "nodejs",
+          "icon": "nodejs",
+          "name": "Node.js",
+          "purpose": "Позволяет выполнять JavaScript на сервере."
+        },
+        {
+          "id": "python",
+          "icon": "python",
+          "name": "Python",
+          "purpose": "Язык с простым синтаксисом для серверов, автоматизации и анализа данных."
+        },
+        {
+          "id": "java",
+          "icon": "java",
+          "name": "Java",
+          "purpose": "Часто используется в крупных корпоративных системах."
+        },
+        {
+          "id": "csharp",
+          "icon": "csharp",
+          "name": "C#",
+          "purpose": "Язык платформы .NET для веб-сервисов, настольных приложений и игр."
+        },
+        {
+          "id": "rest",
+          "icon": "rest",
+          "name": "REST API",
+          "purpose": "Распространённый подход к обмену данными между клиентом и сервером."
+        }
+      ]
+    },
+    {
+      "id": "mobile",
+      "icon": "phone",
+      "title": "Мобильная разработка",
+      "description": "Приложения для смартфонов и планшетов.",
+      "examples": [
+        {
+          "id": "kotlin",
+          "icon": "kotlin",
+          "name": "Kotlin",
+          "purpose": "Современный язык для разработки Android-приложений."
+        },
+        {
+          "id": "swift",
+          "icon": "swift",
+          "name": "Swift",
+          "purpose": "Язык для приложений под iOS и другие платформы Apple."
+        },
+        {
+          "id": "flutter",
+          "icon": "flutter",
+          "name": "Flutter",
+          "purpose": "Фреймворк на языке Dart: общий код для Android и iOS."
+        },
+        {
+          "id": "react-native",
+          "icon": "react-native",
+          "name": "React Native",
+          "purpose": "Мобильные приложения на JavaScript и React."
+        }
+      ]
+    },
+    {
+      "id": "databases",
+      "icon": "database",
+      "title": "Базы данных",
+      "description": "Надёжное хранение, поиск и изменение информации.",
+      "examples": [
+        {
+          "id": "sql",
+          "icon": "sql",
+          "name": "SQL",
+          "purpose": "Язык запросов к реляционным базам данных."
+        },
+        {
+          "id": "postgresql",
+          "icon": "postgresql",
+          "name": "PostgreSQL",
+          "purpose": "Реляционная СУБД с открытым кодом и широкими возможностями."
+        },
+        {
+          "id": "mysql",
+          "icon": "mysql",
+          "name": "MySQL",
+          "purpose": "Популярная реляционная СУБД для веб-приложений."
+        },
+        {
+          "id": "mongodb",
+          "icon": "mongodb",
+          "name": "MongoDB",
+          "purpose": "Документная база данных с гибкой структурой записей."
+        }
+      ]
+    },
+    {
+      "id": "devops",
+      "icon": "tools",
+      "title": "Инструменты и DevOps",
+      "description": "Средства командной работы, сборки и доставки программ пользователям.",
+      "examples": [
+        {
+          "id": "git",
+          "icon": "git",
+          "name": "Git",
+          "purpose": "Система контроля версий: хранит историю изменений кода."
+        },
+        {
+          "id": "github",
+          "icon": "github",
+          "name": "GitHub",
+          "purpose": "Хостинг репозиториев и площадка для совместной работы."
+        },
+        {
+          "id": "docker",
+          "icon": "docker",
+          "name": "Docker",
+          "purpose": "Упаковывает приложение в контейнер, чтобы оно одинаково запускалось везде."
+        },
+        {
+          "id": "linux",
+          "icon": "linux",
+          "name": "Linux",
+          "purpose": "Операционная система, на которой работает множество серверов."
+        },
+        {
+          "id": "cicd",
+          "icon": "cicd",
+          "name": "CI/CD",
+          "purpose": "Практика автоматической проверки и выпуска изменений."
+        }
+      ]
+    },
+    {
+      "id": "design",
+      "icon": "design",
+      "title": "UI/UX-дизайн",
+      "description": "Проектирование удобных и понятных интерфейсов.",
+      "examples": [
+        {
+          "id": "figma",
+          "icon": "figma",
+          "name": "Figma",
+          "purpose": "Инструмент для макетов интерфейса и совместной работы над ними."
+        },
+        {
+          "id": "wireframes",
+          "icon": "wireframes",
+          "name": "Вайрфреймы",
+          "purpose": "Простые схемы экранов, задающие расположение элементов."
+        },
+        {
+          "id": "prototyping",
+          "icon": "prototyping",
+          "name": "Прототипирование",
+          "purpose": "Кликабельная модель продукта для проверки идей до разработки."
+        },
+        {
+          "id": "usability",
+          "icon": "usability",
+          "name": "Юзабилити-тестирование",
+          "purpose": "Наблюдение за пользователями, чтобы найти неудобные места."
+        }
+      ]
+    }
+  ]
 }

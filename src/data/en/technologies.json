@@ -11,5 +11,184 @@
       "description": "Development environments, version control systems and other engineering tools."
     }
   ],
-  "items": []
+  "items": [],
+  "categories": [
+    {
+      "id": "frontend",
+      "title": "Frontend Development",
+      "description": "Everything a user sees and interacts with in the browser.",
+      "examples": [
+        {
+          "id": "html",
+          "name": "HTML",
+          "purpose": "Defines the structure and content of a web page."
+        },
+        {
+          "id": "css",
+          "name": "CSS",
+          "purpose": "Controls the look: colours, layouts and adaptation to screen sizes."
+        },
+        {
+          "id": "javascript",
+          "name": "JavaScript",
+          "purpose": "Makes pages interactive."
+        },
+        {
+          "id": "typescript",
+          "name": "TypeScript",
+          "purpose": "Adds types to JavaScript, helping to catch errors before the code runs."
+        },
+        {
+          "id": "react",
+          "name": "React",
+          "purpose": "A library for building interfaces from reusable components."
+        }
+      ]
+    },
+    {
+      "id": "backend",
+      "title": "Backend Development",
+      "description": "The server side: application logic, request handling and work with data.",
+      "examples": [
+        {
+          "id": "nodejs",
+          "name": "Node.js",
+          "purpose": "Runs JavaScript on the server."
+        },
+        {
+          "id": "python",
+          "name": "Python",
+          "purpose": "A language with simple syntax for servers, automation and data analysis."
+        },
+        {
+          "id": "java",
+          "name": "Java",
+          "purpose": "Widely used in large enterprise systems."
+        },
+        {
+          "id": "csharp",
+          "name": "C#",
+          "purpose": "A .NET language for web services, desktop applications and games."
+        },
+        {
+          "id": "rest",
+          "name": "REST API",
+          "purpose": "A common approach to exchanging data between a client and a server."
+        }
+      ]
+    },
+    {
+      "id": "mobile",
+      "title": "Mobile Development",
+      "description": "Applications for smartphones and tablets.",
+      "examples": [
+        {
+          "id": "kotlin",
+          "name": "Kotlin",
+          "purpose": "A modern language for building Android apps."
+        },
+        {
+          "id": "swift",
+          "name": "Swift",
+          "purpose": "A language for apps on iOS and other Apple platforms."
+        },
+        {
+          "id": "flutter",
+          "name": "Flutter",
+          "purpose": "A Dart framework: one codebase for Android and iOS."
+        },
+        {
+          "id": "react-native",
+          "name": "React Native",
+          "purpose": "Mobile apps built with JavaScript and React."
+        }
+      ]
+    },
+    {
+      "id": "databases",
+      "title": "Databases",
+      "description": "Reliable storage, search and updating of information.",
+      "examples": [
+        {
+          "id": "sql",
+          "name": "SQL",
+          "purpose": "A query language for relational databases."
+        },
+        {
+          "id": "postgresql",
+          "name": "PostgreSQL",
+          "purpose": "A feature-rich open-source relational database."
+        },
+        {
+          "id": "mysql",
+          "name": "MySQL",
+          "purpose": "A popular relational database for web applications."
+        },
+        {
+          "id": "mongodb",
+          "name": "MongoDB",
+          "purpose": "A document database with a flexible record structure."
+        }
+      ]
+    },
+    {
+      "id": "devops",
+      "title": "Tools & DevOps",
+      "description": "Means of teamwork, building software and delivering it to users.",
+      "examples": [
+        {
+          "id": "git",
+          "name": "Git",
+          "purpose": "A version control system that keeps the history of code changes."
+        },
+        {
+          "id": "github",
+          "name": "GitHub",
+          "purpose": "Hosts repositories and supports collaboration."
+        },
+        {
+          "id": "docker",
+          "name": "Docker",
+          "purpose": "Packages an application into a container so it runs the same everywhere."
+        },
+        {
+          "id": "linux",
+          "name": "Linux",
+          "purpose": "An operating system that runs a large share of servers."
+        },
+        {
+          "id": "cicd",
+          "name": "CI/CD",
+          "purpose": "The practice of automatically testing and releasing changes."
+        }
+      ]
+    },
+    {
+      "id": "design",
+      "title": "UI/UX Design",
+      "description": "Designing convenient and clear interfaces.",
+      "examples": [
+        {
+          "id": "figma",
+          "name": "Figma",
+          "purpose": "A tool for designing interface mock-ups together."
+        },
+        {
+          "id": "wireframes",
+          "name": "Wireframes",
+          "purpose": "Simple screen sketches that set out where elements go."
+        },
+        {
+          "id": "prototyping",
+          "name": "Prototyping",
+          "purpose": "A clickable model of a product to test ideas before development."
+        },
+        {
+          "id": "usability",
+          "name": "Usability testing",
+          "purpose": "Watching people use a product to find where they struggle."
+        }
+      ]
+    }
+  ]
 }

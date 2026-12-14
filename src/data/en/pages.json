@@ -111,9 +111,15 @@
     "intro": {
       "eyebrow": "Technologies",
       "title": "Languages and tools",
-      "lead": "This page will list the programming languages and tools taught in the programme, with a short note on what each one is used for."
+      "lead": "Examples of programming languages, tools and other technologies used in Software Engineering: from interfaces and servers to databases and design."
     },
-    "listLabel": "Technologies"
+    "listLabel": "Technologies",
+    "map": {
+      "eyebrow": "Technology map",
+      "title": "Areas of development",
+      "intro": "Choose an area to see example technologies and what each one is used for.",
+      "notice": "Examples of technologies used in Software Engineering. The official list of technologies taught is to be confirmed"
+    }
   },
   "teachers": {
     "intro": {
