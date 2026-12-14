@@ -49,6 +49,8 @@
   },
   "teachers": { "position": "Кызматы", "subject": "Адистиги", "bio": "Өмүр баяны" },
   "careers": {
+    "tasks": "Типтүү тапшырмалар",
+    "levelSwitcher": "Деңгээлди тандоо",
     "responsibilities": "Негизги милдеттер",
     "skills": "Керектүү көндүмдөр",
     "technologies": "Технологиялардын мисалдары"

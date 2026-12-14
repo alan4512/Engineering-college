@@ -1,4 +1,5 @@
 import CareerCard from '../components/CareerCard'
+import CareerRoadmap from '../components/CareerRoadmap'
 import InfoCard from '../components/InfoCard'
 import LocalizedLink from '../components/LocalizedLink'
 import PageIntro from '../components/PageIntro'
@@ -17,7 +18,7 @@ export default function CareersPage() {
   usePageTitle(messages.nav.careers)
 
   const page = getPageContent(language).careers
-  const { paths, partners, internships } = getCareersContent(language)
+  const { paths, partners, internships, roadmap } = getCareersContent(language)
 
   return (
     <>
@@ -30,6 +31,19 @@ export default function CareersPage() {
             <CareerCard key={path.id} path={path} />
           ))}
         </ul>
+      </section>
+
+      <section className="content-section" aria-labelledby="careers-roadmap-title">
+        <SectionHeading
+          id="careers-roadmap-title"
+          eyebrow={page.roadmap.eyebrow}
+          title={page.roadmap.title}
+          intro={page.roadmap.intro}
+        />
+        <p className="career-notice">
+          <Text value={page.roadmap.notice} />
+        </p>
+        <CareerRoadmap levels={roadmap} />
       </section>
 
       <section className="content-section" aria-labelledby="careers-college-title">

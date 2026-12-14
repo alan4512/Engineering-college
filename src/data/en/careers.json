@@ -102,5 +102,58 @@
         "Teamwork"
       ]
     }
+  ],
+  "roadmap": [
+    {
+      "id": "junior",
+      "title": "Junior Developer",
+      "description": "Entry level: the developer learns the fundamentals and solves small tasks with support from more experienced colleagues.",
+      "skills": [
+        "Fundamentals of the chosen programming language",
+        "Working with a version control system",
+        "Reading other people’s code and documentation",
+        "Asking questions and accepting feedback"
+      ],
+      "tasks": [
+        "Fixing simple bugs",
+        "Implementing small parts of features",
+        "Writing simple tests",
+        "Revising code after review"
+      ]
+    },
+    {
+      "id": "middle",
+      "title": "Middle Developer",
+      "description": "Intermediate level: the developer takes tasks from discussion to result independently.",
+      "skills": [
+        "Confident use of the language and frameworks",
+        "Designing APIs and data structures",
+        "Debugging and testing",
+        "Estimating the size and complexity of tasks"
+      ],
+      "tasks": [
+        "Developing whole features",
+        "Reviewing colleagues’ code",
+        "Improving existing code",
+        "Discussing requirements with the team"
+      ]
+    },
+    {
+      "id": "senior",
+      "title": "Senior Developer",
+      "description": "Senior level: the developer is responsible for technical decisions and helps the team grow.",
+      "skills": [
+        "Software system architecture",
+        "Security and performance",
+        "Weighing risks and trade-offs",
+        "Mentoring and clear communication"
+      ],
+      "tasks": [
+        "Designing the architecture",
+        "Choosing technologies and approaches",
+        "Solving complex technical problems",
+        "Supporting and teaching colleagues"
+      ]
+    }
   ]
 }

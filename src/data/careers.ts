@@ -12,6 +12,15 @@ export type CareerPath = {
   technologies: string[]
 }
 
+export type CareerLevel = {
+  id: string
+  title: string
+  description: string
+  skills: string[]
+  tasks: string[]
+  technologies: string[]
+}
+
 export type Partner = {
   id: string
   name: string
@@ -29,6 +38,7 @@ export type CareersContent = {
   paths: CareerPath[]
   partners: Partner[]
   internships: Internship[]
+  roadmap: CareerLevel[]
 }
 
 const source: CareersContent = ru

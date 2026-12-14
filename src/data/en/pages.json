@@ -145,6 +145,12 @@
       "title": "Career paths",
       "intro": "Responsibilities and technologies are typical examples. They may differ from company to company."
     },
+    "roadmap": {
+      "eyebrow": "Career growth",
+      "title": "Developer roadmap",
+      "intro": "Choose a level to see its skills, tasks and example technologies.",
+      "notice": "This is a general example of career development in Software Engineering. It is not an official college programme or a guarantee of employment."
+    },
     "college": {
       "eyebrow": "Engineering College",
       "title": "Partners and internships",

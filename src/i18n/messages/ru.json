@@ -49,6 +49,8 @@
   },
   "teachers": { "position": "Должность", "subject": "Специализация", "bio": "Биография" },
   "careers": {
+    "tasks": "Типичные задачи",
+    "levelSwitcher": "Выбор уровня",
     "responsibilities": "Основные обязанности",
     "skills": "Необходимые навыки",
     "technologies": "Примеры технологий"

@@ -49,6 +49,8 @@
   },
   "teachers": { "position": "Position", "subject": "Specialisation", "bio": "Biography" },
   "careers": {
+    "tasks": "Typical tasks",
+    "levelSwitcher": "Choose a level",
     "responsibilities": "Main responsibilities",
     "skills": "Required skills",
     "technologies": "Example technologies"
