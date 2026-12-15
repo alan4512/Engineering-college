@@ -33,10 +33,10 @@ jobs:
       - name: Build the site
         run: npm run build
         env:
-          # The site is served from https://alan4512.github.io/engineering-college/
-          VITE_BASE: /engineering-college/
+          # The site is served from https://alan4512.github.io/Engineering-college/
+          VITE_BASE: /Engineering-college/
 
-      # GitHub Pages has no rewrite rules: unknown paths such as /engineering-college/ru/curriculum
+      # GitHub Pages has no rewrite rules: unknown paths such as /Engineering-college/ru/curriculum
       # are answered with 404.html, so it is a copy of index.html and the router opens the page.
       - name: Add SPA fallback
         run: cp dist/index.html dist/404.html
