@@ -1,0 +1,12 @@
+{
+  "eyebrow": "The site in numbers",
+  "title": "What is on this site",
+  "intro": "These are only numbers you can check on the site itself. College statistics will appear once they are confirmed.",
+  "note": "These numbers describe the structure of the website, not the college: the numbers of students, graduates, teachers and partners are not stated here.",
+  "items": [
+    { "id": "languages", "label": "interface languages", "description": "Russian, Kyrgyz and English" },
+    { "id": "pages", "label": "sections in the navigation", "description": "From the home page to contacts" },
+    { "id": "stages", "label": "stages of the life cycle", "description": "Requirements, architecture, development, testing" },
+    { "id": "college", "label": "College figures", "description": "To be published once the college confirms them" }
+  ]
+}

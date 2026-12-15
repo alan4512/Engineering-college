@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" role="img" aria-labelledby="title description">
-  <title id="title">Nexora AI skills workflow</title>
+  <title id="title">Engineering College AI skills workflow</title>
   <desc id="description">Frontend Design shapes the interface, React Best Practices guides implementation, and Web Design Guidelines reviews accessibility and usability.</desc>
   <defs>
     <marker id="arrow" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto">
@@ -8,7 +8,7 @@
   </defs>
   <rect width="1200" height="360" rx="18" fill="#142430"/>
   <path d="M0 66H1200" stroke="#34505d"/>
-  <text x="54" y="43" fill="#77d7c2" font-family="Segoe UI, sans-serif" font-size="15" font-weight="600" letter-spacing="1.2">NEXORA · PROJECT SKILLS</text>
+  <text x="54" y="43" fill="#77d7c2" font-family="Segoe UI, sans-serif" font-size="15" font-weight="600" letter-spacing="1.2">ENGINEERING COLLEGE · PROJECT SKILLS</text>
 
   <g font-family="Segoe UI, sans-serif">
     <rect x="54" y="112" width="320" height="176" rx="12" fill="#1b303d" stroke="#45606b"/>

@@ -8,6 +8,7 @@ import { usePageTitle } from '../hooks/usePageTitle'
 import { useLanguage } from '../i18n/LanguageContext'
 import type { Localized } from '../i18n/localize'
 import { useMessages } from '../i18n/messages'
+import { assetUrl } from '../utils/assetUrl'
 import NotFoundPage from './NotFoundPage'
 
 function ProjectDetails({ project }: { project: Localized<Project> }) {
@@ -39,7 +40,7 @@ function ProjectDetails({ project }: { project: Localized<Project> }) {
           {project.image ? (
             <img
               className="project-image project-figure"
-              src={project.image}
+              src={assetUrl(project.image)}
               alt={project.imageAlt.text}
               lang={project.imageAlt.lang}
               width={640}

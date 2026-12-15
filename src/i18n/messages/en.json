@@ -1,6 +1,6 @@
 {
   "skipLink": "Skip to content",
-  "brandHome": "Nexora — home",
+  "brandHome": "Engineering College — home",
   "menu": { "open": "Open menu", "close": "Close menu" },
   "mainNavigation": "Main navigation",
   "languageSwitcher": "Choose language",
@@ -56,6 +56,18 @@
     "technologies": "Example technologies"
   },
   "contacts": { "address": "Address", "map": "Map", "mapLabel": "Map: location to be confirmed" },
+  "faq": {
+    "searchLabel": "Search questions and answers",
+    "searchPlaceholder": "Enter a word or phrase",
+    "clear": "Clear search",
+    "empty": "Nothing found for “{query}”. Try another word or clear the search.",
+    "found": "Questions found: {count}"
+  },
+  "codeDemo": {
+    "description": "A code editor window in which four short examples are typed and deleted in turn: JavaScript, Java, HTML with CSS and Python.",
+    "pause": "Pause",
+    "play": "Play"
+  },
   "contactForm": {
     "title": "Ask a question",
     "name": "Name",

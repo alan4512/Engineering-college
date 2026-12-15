@@ -1,6 +1,6 @@
 {
   "skipLink": "Перейти к содержимому",
-  "brandHome": "Nexora — главная",
+  "brandHome": "Engineering College — главная",
   "menu": { "open": "Открыть меню", "close": "Закрыть меню" },
   "mainNavigation": "Основная навигация",
   "languageSwitcher": "Выбор языка",
@@ -56,6 +56,18 @@
     "technologies": "Примеры технологий"
   },
   "contacts": { "address": "Адрес", "map": "Карта", "mapLabel": "Карта: расположение уточняется" },
+  "faq": {
+    "searchLabel": "Поиск по вопросам и ответам",
+    "searchPlaceholder": "Введите слово или фразу",
+    "clear": "Очистить поиск",
+    "empty": "По запросу «{query}» ничего не найдено. Попробуйте другое слово или очистите поиск.",
+    "found": "Найдено вопросов: {count}"
+  },
+  "codeDemo": {
+    "description": "Окно редактора кода, в котором по очереди печатаются и стираются четыре коротких учебных примера: JavaScript, Java, HTML с CSS и Python.",
+    "pause": "Пауза",
+    "play": "Запустить"
+  },
   "contactForm": {
     "title": "Задать вопрос",
     "name": "Имя",

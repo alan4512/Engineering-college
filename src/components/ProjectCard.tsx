@@ -1,6 +1,7 @@
 import type { Project, ProjectCategory } from '../data/projects'
 import type { Localized } from '../i18n/localize'
 import { useMessages } from '../i18n/messages'
+import { assetUrl } from '../utils/assetUrl'
 import DemoLabel from './DemoLabel'
 import Heading, { type HeadingLevel } from './Heading'
 import LocalizedLink from './LocalizedLink'
@@ -20,7 +21,7 @@ export default function ProjectCard({ project, category, headingLevel = 2 }: Pro
     <li className="project-card">
       <img
         className="project-image"
-        src={project.image}
+        src={assetUrl(project.image)}
         alt={project.imageAlt.text}
         lang={project.imageAlt.lang}
         width={640}

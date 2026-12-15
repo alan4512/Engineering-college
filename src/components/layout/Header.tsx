@@ -41,7 +41,7 @@ export default function Header() {
         <span className="brand-mark" aria-hidden="true">
           <span />
         </span>
-        <span translate="no">Nexora</span>
+        <span translate="no">Engineering College</span>
       </LocalizedLink>
 
       <span className="course-label" lang="en">

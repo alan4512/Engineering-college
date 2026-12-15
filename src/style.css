@@ -1,5 +1,5 @@
 /* ==========================================================================
-   Nexora — Modern Light (SRS v2.0: NFR-20, UX-08)
+   Engineering College — Modern Light (SRS v2.0: NFR-20, UX-08)
    Light theme only. Colour values are working values until the design
    system fixes exact HEX codes (SRS TODO-07).
    ========================================================================== */
@@ -58,6 +58,8 @@ body {
   min-height: 100svh;
   display: flex;
   flex-direction: column;
+  /* Lets decorative glows extend past the viewport edge without a horizontal scrollbar. */
+  overflow-x: clip;
 }
 
 a {
@@ -284,9 +286,9 @@ button:focus-visible {
 
 .hero-brand {
   display: block;
-  font-size: clamp(3.2rem, 7.4vw, 5.6rem);
-  line-height: 1;
-  letter-spacing: -0.05em;
+  font-size: clamp(2.6rem, 5.4vw, 4.4rem);
+  line-height: 1.04;
+  letter-spacing: -0.045em;
 }
 
 .hero-subtitle {
@@ -378,121 +380,11 @@ button:focus-visible {
   color: var(--color-primary);
 }
 
-.workflow-figure {
-  position: relative;
-  margin: 0;
-  padding: clamp(22px, 3vw, 34px);
-  overflow: hidden;
-  border: 1px solid var(--color-line);
-  border-radius: var(--radius-card);
-  background-color: var(--color-surface);
-  background-image:
-    linear-gradient(rgba(37, 87, 214, 0.045) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(37, 87, 214, 0.045) 1px, transparent 1px);
-  background-size: 28px 28px;
-  box-shadow: var(--shadow-raised);
-}
-
-.workflow-heading {
-  display: flex;
-  align-items: center;
-  gap: 11px;
-  padding-bottom: 20px;
-  border-bottom: 1px solid var(--color-line);
-  color: var(--color-text);
-  font-size: 0.94rem;
-  font-weight: 600;
-}
-
-.workflow-indicator {
-  width: 8px;
-  height: 8px;
-  border-radius: 50%;
-  background: var(--color-accent);
-  box-shadow: 0 0 0 4px var(--color-accent-soft);
-}
-
-.workflow-list {
-  position: relative;
-  margin: 12px 0;
-  padding: 0;
-  list-style: none;
-}
-
-.workflow-list::after {
-  position: absolute;
-  top: 25px;
-  right: 4px;
-  bottom: 25px;
-  width: 1px;
-  background: var(--color-line-strong);
-  content: "";
-}
-
-.workflow-stage {
-  position: relative;
-  z-index: 1;
-  display: grid;
-  grid-template-columns: 38px 1fr 9px;
-  align-items: center;
-  gap: 14px;
-  min-height: 65px;
-  border-bottom: 1px solid var(--color-line);
-}
-
-.workflow-stage:last-child {
-  border-bottom: 0;
-}
-
-.stage-number,
 .feature-number {
   color: var(--color-primary);
   font-family: var(--font-mono);
   font-size: 0.76rem;
   font-variant-numeric: tabular-nums;
-}
-
-.stage-copy {
-  display: grid;
-  gap: 1px;
-}
-
-.stage-title {
-  color: var(--color-text);
-  font-size: 0.92rem;
-  font-weight: 600;
-}
-
-.stage-detail {
-  color: var(--color-text-muted);
-  font-size: 0.78rem;
-}
-
-.stage-node {
-  width: 9px;
-  height: 9px;
-  border: 2px solid var(--color-primary);
-  border-radius: 50%;
-  background: var(--color-surface);
-}
-
-.workflow-stage:first-child .stage-node,
-.workflow-stage:last-child .stage-node {
-  border-color: var(--color-accent);
-}
-
-.workflow-footer {
-  display: flex;
-  align-items: center;
-  gap: 10px;
-  color: var(--color-text-muted);
-  font-size: 0.76rem;
-}
-
-.workflow-footer-line {
-  width: 24px;
-  height: 1px;
-  background: var(--color-accent);
 }
 
 .home-section {
@@ -1025,11 +917,6 @@ button:focus-visible {
     gap: 48px;
   }
 
-  .workflow-figure {
-    width: min(100%, 600px);
-    box-sizing: border-box;
-  }
-
   .section-heading {
     grid-template-columns: minmax(0, 1fr) minmax(220px, 0.8fr);
     gap: 28px;
@@ -1056,7 +943,7 @@ button:focus-visible {
   }
 
   .hero-brand {
-    font-size: clamp(2.9rem, 15vw, 3.6rem);
+    font-size: clamp(2.4rem, 12vw, 3.2rem);
   }
 
   .hero-description {
@@ -1070,10 +957,6 @@ button:focus-visible {
 
   .hero-actions .button {
     flex: 1 1 140px;
-  }
-
-  .workflow-figure {
-    padding: 20px;
   }
 
   .section-heading,
@@ -2672,5 +2555,631 @@ textarea.form-control {
     left: 35px;
     width: 2px;
     height: 16px;
+  }
+}
+
+/* ==========================================================================
+   Statistics block on Home (NFR-16: only figures counted from the site itself)
+   ========================================================================== */
+
+.stat-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 20px;
+  margin: 40px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.stat-card {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  padding: 24px;
+  border: 1px solid var(--color-line);
+  border-radius: var(--radius-card);
+  background: var(--color-surface);
+  box-shadow: var(--shadow-soft);
+}
+
+.stat-value {
+  margin: 0 0 8px;
+  background: linear-gradient(90deg, var(--color-primary), var(--color-accent));
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  font-size: clamp(2.4rem, 4vw, 3.2rem);
+  font-weight: 700;
+  line-height: 1.1;
+  letter-spacing: -0.03em;
+}
+
+.stat-card-pending {
+  border-style: dashed;
+  background: var(--color-bg-subtle);
+  box-shadow: none;
+}
+
+.stat-card-pending .stat-value {
+  background: none;
+  color: var(--color-line-strong);
+}
+
+.stat-label {
+  margin: 0 0 8px;
+  color: var(--color-text);
+  font-size: 1.02rem;
+  font-weight: 650;
+  line-height: 1.35;
+  overflow-wrap: anywhere;
+}
+
+.stat-description {
+  margin: 0 0 8px;
+  color: var(--color-text-muted);
+  font-size: 0.92rem;
+}
+
+.stat-note {
+  margin: 24px 0 0;
+  max-width: 70ch;
+}
+
+@media (max-width: 1100px) {
+  .stat-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 600px) {
+  .stat-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 16px;
+    margin-top: 28px;
+  }
+
+  .stat-card {
+    padding: 20px;
+  }
+}
+
+/* ==========================================================================
+   FAQ search (FR-14)
+   ========================================================================== */
+
+.faq-search {
+  max-width: 880px;
+  margin-top: 40px;
+}
+
+.faq-search + .faq-list {
+  margin-top: 16px;
+}
+
+.faq-search-label {
+  display: block;
+  margin-bottom: 8px;
+  color: var(--color-text);
+  font-size: 0.92rem;
+  font-weight: 600;
+}
+
+.faq-search-control {
+  position: relative;
+}
+
+.faq-search-input {
+  width: 100%;
+  min-height: 48px;
+  padding: 10px 48px 10px 16px;
+  border: 1px solid var(--color-line-strong);
+  border-radius: var(--radius-control);
+  background: var(--color-surface);
+  color: var(--color-text);
+  font: inherit;
+  font-size: 1rem;
+  appearance: none;
+  -webkit-appearance: none;
+}
+
+.faq-search-input::-webkit-search-cancel-button,
+.faq-search-input::-webkit-search-decoration {
+  -webkit-appearance: none;
+  appearance: none;
+}
+
+.faq-search-input::placeholder {
+  color: var(--color-text-muted);
+}
+
+.faq-search-input:hover {
+  border-color: var(--color-primary);
+}
+
+.faq-search-input:focus-visible {
+  outline: 3px solid var(--color-primary);
+  outline-offset: 2px;
+  border-color: var(--color-primary);
+}
+
+.faq-search-clear {
+  position: absolute;
+  top: 50%;
+  right: 6px;
+  display: grid;
+  width: 40px;
+  height: 40px;
+  place-items: center;
+  transform: translateY(-50%);
+  border: 0;
+  border-radius: var(--radius-control);
+  background: transparent;
+  color: var(--color-text-muted);
+  font-size: 1.5rem;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.faq-search-clear:hover {
+  background: var(--color-primary-soft);
+  color: var(--color-primary);
+}
+
+.faq-search-clear:focus-visible {
+  outline: 3px solid var(--color-primary);
+  outline-offset: 1px;
+}
+
+.faq-search-status {
+  min-height: 1.5em;
+  margin: 10px 0 0;
+  color: var(--color-text-muted);
+  font-size: 0.92rem;
+  overflow-wrap: anywhere;
+}
+
+@media (max-width: 600px) {
+  .faq-search {
+    margin-top: 28px;
+  }
+}
+
+/* ==========================================================================
+   Animated code editor on Home
+   ========================================================================== */
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+.code-window {
+  --code-line-height: 1.75;
+  --code-font-size: clamp(12px, 3.4vw, 16px);
+  position: relative;
+  width: 100%;
+  max-width: 880px;
+  box-sizing: border-box;
+  margin: 40px 0 0;
+  overflow: hidden;
+  /* The ring is a rotating conic gradient painted under the border; the inside stays solid dark. */
+  border: 2px solid transparent;
+  border-radius: var(--radius-card);
+  background:
+    linear-gradient(#101829, #101829) padding-box,
+    conic-gradient(
+        from var(--code-angle),
+        #2557d6,
+        #8b5cf6 25%,
+        #22b8cf 50%,
+        #7546d4 75%,
+        #2557d6
+      )
+      border-box;
+  box-shadow:
+    0 2px 4px rgba(16, 24, 40, 0.06),
+    0 24px 48px -24px rgba(84, 70, 212, 0.35);
+  animation: code-border-spin 16s linear infinite;
+}
+
+@property --code-angle {
+  syntax: "<angle>";
+  inherits: false;
+  initial-value: 0deg;
+}
+
+@keyframes code-border-spin {
+  to {
+    --code-angle: 360deg;
+  }
+}
+
+/* Soft light spots drifting behind the code. Low opacity, no blur filter, no flashing. */
+.code-glow {
+  position: absolute;
+  z-index: 0;
+  width: 70%;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  pointer-events: none;
+  will-change: transform;
+}
+
+.code-glow-a {
+  top: -32%;
+  left: -18%;
+  background: radial-gradient(circle, rgba(37, 87, 214, 0.32), transparent 66%);
+  animation: code-drift-a 19s ease-in-out infinite alternate;
+}
+
+.code-glow-b {
+  right: -22%;
+  bottom: -38%;
+  background: radial-gradient(circle, rgba(117, 70, 212, 0.3), transparent 66%);
+  animation: code-drift-b 23s ease-in-out infinite alternate;
+}
+
+.code-glow-c {
+  top: 20%;
+  left: 30%;
+  width: 45%;
+  background: radial-gradient(circle, rgba(34, 184, 207, 0.14), transparent 66%);
+  animation: code-drift-c 27s ease-in-out infinite alternate;
+}
+
+@keyframes code-drift-a {
+  to {
+    transform: translate3d(38%, 24%, 0) scale(1.12);
+  }
+}
+
+@keyframes code-drift-b {
+  to {
+    transform: translate3d(-34%, -26%, 0) scale(1.1);
+  }
+}
+
+@keyframes code-drift-c {
+  from {
+    transform: translate3d(-30%, 10%, 0);
+  }
+  to {
+    transform: translate3d(40%, -20%, 0) scale(1.15);
+  }
+}
+
+/* Slow, small hue shift of the syntax colours; the text stays readable at every point. */
+.code-content {
+  animation: code-hue 20s ease-in-out infinite alternate;
+}
+
+@keyframes code-hue {
+  from {
+    filter: hue-rotate(-16deg);
+  }
+  to {
+    filter: hue-rotate(22deg);
+  }
+}
+
+/* Everything shimmers only while the window is live (visible, tab active, not paused). */
+.code-window:not(.is-live),
+.code-window:not(.is-live) .code-glow,
+.code-window:not(.is-live) .code-content {
+  animation-play-state: paused;
+}
+
+.code-titlebar,
+.code-body,
+.code-caption {
+  position: relative;
+  z-index: 1;
+}
+
+.hero-section .code-window {
+  max-width: none;
+  margin: 0;
+}
+
+/* Page glow around the editor: part of the page background, it scrolls with the page. */
+.code-stage {
+  position: relative;
+  min-width: 0;
+}
+
+.code-aura {
+  position: absolute;
+  z-index: -1;
+  inset: -75% -95%;
+  pointer-events: none;
+}
+
+.code-aura > span {
+  position: absolute;
+  border-radius: 50%;
+  will-change: transform, opacity;
+}
+
+/* Each spot is brightest near the window and fades out in several steps into the light page. */
+.code-aura-blue {
+  top: 12%;
+  left: 24%;
+  width: 46%;
+  height: 46%;
+  background: radial-gradient(
+    closest-side,
+    rgba(37, 87, 214, 0.26),
+    rgba(37, 87, 214, 0.15) 35%,
+    rgba(37, 87, 214, 0.05) 68%,
+    transparent
+  );
+  animation: aura-blue 34s ease-in-out infinite alternate;
+}
+
+.code-aura-violet {
+  top: 26%;
+  left: 40%;
+  width: 44%;
+  height: 44%;
+  background: radial-gradient(
+    closest-side,
+    rgba(117, 70, 212, 0.24),
+    rgba(117, 70, 212, 0.13) 35%,
+    rgba(117, 70, 212, 0.045) 68%,
+    transparent
+  );
+  animation: aura-violet 41s ease-in-out infinite alternate;
+}
+
+.code-aura-cyan {
+  top: 30%;
+  left: 18%;
+  width: 36%;
+  height: 36%;
+  background: radial-gradient(
+    closest-side,
+    rgba(34, 184, 207, 0.2),
+    rgba(34, 184, 207, 0.1) 35%,
+    rgba(34, 184, 207, 0.03) 68%,
+    transparent
+  );
+  animation: aura-cyan 29s ease-in-out infinite alternate;
+}
+
+/* Slow drift plus a gentle change of strength: the dominant tint shifts between blue, violet and cyan. */
+@keyframes aura-blue {
+  from {
+    opacity: 1;
+    transform: translate3d(-6%, -4%, 0) scale(1);
+  }
+  to {
+    opacity: 0.55;
+    transform: translate3d(14%, 8%, 0) scale(1.12);
+  }
+}
+
+@keyframes aura-violet {
+  from {
+    opacity: 0.55;
+    transform: translate3d(10%, 6%, 0) scale(1.08);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(-12%, -8%, 0) scale(0.96);
+  }
+}
+
+@keyframes aura-cyan {
+  from {
+    opacity: 0.9;
+    transform: translate3d(-4%, 8%, 0) scale(0.95);
+  }
+  to {
+    opacity: 0.4;
+    transform: translate3d(16%, -10%, 0) scale(1.1);
+  }
+}
+
+.code-stage:not(.is-live) .code-aura > span {
+  animation-play-state: paused;
+}
+
+.code-titlebar {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 12px 16px;
+  border-bottom: 1px solid #263148;
+  background: #172136;
+}
+
+.code-dots {
+  display: inline-flex;
+  gap: 7px;
+}
+
+.code-dots span {
+  width: 11px;
+  height: 11px;
+  border-radius: 50%;
+  background: #3a4660;
+}
+
+.code-dots span:nth-child(1) {
+  background: #7546d4;
+}
+
+.code-dots span:nth-child(2) {
+  background: #2557d6;
+}
+
+.code-filename {
+  min-width: 0;
+  overflow: hidden;
+  color: #aab4c8;
+  font-family: var(--font-mono);
+  font-size: 0.8rem;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  animation: code-filename-in 0.4s ease both;
+}
+
+@keyframes code-filename-in {
+  from {
+    opacity: 0;
+    transform: translateY(4px);
+  }
+}
+
+.code-body {
+  display: flex;
+  gap: 14px;
+  box-sizing: border-box;
+  /* Fixed height: the tallest snippet decides, so the block never jumps while typing. */
+  height: calc(var(--code-lines) * var(--code-font-size) * var(--code-line-height) + 40px);
+  padding: 20px 16px;
+  overflow: hidden;
+  font-family: var(--font-mono);
+  font-size: var(--code-font-size);
+  line-height: var(--code-line-height);
+  font-variant-ligatures: none;
+}
+
+.code-gutter,
+.code-content {
+  margin: 0;
+  font: inherit;
+  line-height: inherit;
+}
+
+.code-gutter {
+  min-width: 2ch;
+  flex: none;
+  color: #4d5b78;
+  text-align: right;
+  user-select: none;
+}
+
+.code-content {
+  min-width: 0;
+  color: #e4e9f2;
+  white-space: pre;
+}
+
+.code-content code {
+  font: inherit;
+}
+
+.token-keyword {
+  color: #c4a7ff;
+}
+
+.token-string {
+  color: #8fd8a8;
+}
+
+.token-function {
+  color: #7db4ff;
+}
+
+.token-comment {
+  color: #8592ad;
+  font-style: italic;
+}
+
+.token-number {
+  color: #f2b985;
+}
+
+.token-type {
+  color: #7fd6dc;
+}
+
+.token-tag {
+  color: #ff9ab8;
+}
+
+.token-attr {
+  color: #a9c4ff;
+}
+
+.code-cursor {
+  display: inline-block;
+  width: 0.55ch;
+  height: 1.15em;
+  margin-left: 1px;
+  background: #8fb2ff;
+  vertical-align: text-bottom;
+  animation: code-blink 1.1s steps(1) infinite;
+}
+
+.code-cursor.is-active {
+  animation: none;
+}
+
+@keyframes code-blink {
+  50% {
+    opacity: 0;
+  }
+}
+
+.code-caption {
+  display: flex;
+  justify-content: flex-end;
+  padding: 0 12px 12px;
+}
+
+.code-caption:not(:has(.code-toggle)) {
+  display: none;
+}
+
+.code-toggle {
+  min-height: 36px;
+  padding: 4px 14px;
+  border: 1px solid #34425f;
+  border-radius: var(--radius-control);
+  background: transparent;
+  color: #c9d2e4;
+  font: inherit;
+  font-size: 0.82rem;
+  cursor: pointer;
+}
+
+.code-toggle:hover {
+  border-color: #8fb2ff;
+  color: #ffffff;
+}
+
+.code-toggle:focus-visible {
+  outline: 3px solid #8fb2ff;
+  outline-offset: 2px;
+}
+
+@media (max-width: 600px) {
+  .code-window {
+    margin-top: 28px;
+  }
+
+  .code-body {
+    gap: 10px;
+    padding: 16px 12px;
+    height: calc(var(--code-lines) * var(--code-font-size) * var(--code-line-height) + 32px);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .code-window,
+  .code-glow,
+  .code-aura > span,
+  .code-content,
+  .code-cursor,
+  .code-filename {
+    animation: none;
   }
 }

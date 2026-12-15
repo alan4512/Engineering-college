@@ -1,6 +1,6 @@
-# AI Skills in Nexora
+# AI Skills in Engineering College
 
-This document describes the three project-local GitHub Copilot skills used in Nexora. The descriptions below are written for this project and are not copied from the original skill files.
+This document describes the three project-local GitHub Copilot skills used in Engineering College. The descriptions below are written for this project and are not copied from the original skill files.
 
 ## Installed Skills
 
@@ -46,5 +46,5 @@ This document describes the three project-local GitHub Copilot skills used in Ne
 - Missing files: **0**
 - Extra files: **0**
 - Hash mismatches: **0**
-- The AI agent read and applied these skills while analyzing Nexora: `frontend-design` informed the homepage design, `vercel-react-best-practices` informed the `App.tsx` review, and `web-design-guidelines` informed the accessibility and usability review.
+- The AI agent read and applied these skills while analyzing Engineering College: `frontend-design` informed the homepage design, `vercel-react-best-practices` informed the `App.tsx` review, and `web-design-guidelines` informed the accessibility and usability review.
 - No skill scripts were found or executed.

@@ -3,19 +3,24 @@ import FeatureCard from '../components/FeatureCard'
 import InfoCard from '../components/InfoCard'
 import LocalizedLink from '../components/LocalizedLink'
 import NewsCard from '../components/NewsCard'
+import CodeWindow from '../components/CodeWindow'
 import Placeholder from '../components/Placeholder'
 import ProjectCard from '../components/ProjectCard'
 import SectionHeading from '../components/SectionHeading'
+import StatCard from '../components/StatCard'
 import Text from '../components/Text'
+import { navItems } from '../components/layout/navigation'
 import { getFaqItems } from '../data/faq'
 import { getHomeContent } from '../data/home'
 import { getNewsItems } from '../data/news'
 import { getPageContent } from '../data/pages'
 import { findProjectCategory, getProjectsData } from '../data/projects'
 import { getReasons } from '../data/reasons'
+import { getStatsContent } from '../data/stats'
 import { getTechnologies } from '../data/technologies'
 import { usePageTitle } from '../hooks/usePageTitle'
 import { useLanguage } from '../i18n/LanguageContext'
+import { LANGUAGES } from '../i18n/languages'
 import { useMessages } from '../i18n/messages'
 
 const LATEST_NEWS_COUNT = 3
@@ -30,6 +35,13 @@ export default function HomePage() {
   const { hero, lifecycle, approach, cta } = getHomeContent(language)
   const { categories, projects } = getProjectsData(language)
   const latestNews = getNewsItems(language).slice(0, LATEST_NEWS_COUNT)
+  const stats = getStatsContent(language)
+  // Only figures counted from the site itself; any other id has no confirmed value (NFR-16).
+  const statValues: Record<string, number> = {
+    languages: LANGUAGES.length,
+    pages: navItems.length,
+    stages: lifecycle.stages.length,
+  }
   const featuredProjects = projects.slice(0, FEATURED_PROJECTS_COUNT)
 
   return (
@@ -41,10 +53,10 @@ export default function HomePage() {
           </p>
           <h1 className="hero-title" id="hero-title">
             <span className="hero-brand" translate="no">
-              Nexora
+              Engineering College
             </span>
             <span className="hero-subtitle" lang={language === 'en' ? undefined : 'en'}>
-              Software Engineering — Engineering College
+              Software Engineering
             </span>
           </h1>
           <p className="hero-tagline">
@@ -63,36 +75,7 @@ export default function HomePage() {
           </div>
         </div>
 
-        <figure className="workflow-figure">
-          <figcaption className="workflow-heading">
-            <span className="workflow-indicator" aria-hidden="true" />
-            <Text value={lifecycle.title} />
-          </figcaption>
-          <ol className="workflow-list">
-            {lifecycle.stages.map((stage, index) => (
-              <li className="workflow-stage" key={stage.id}>
-                <span className="stage-number" aria-hidden="true">
-                  {String(index + 1).padStart(2, '0')}
-                </span>
-                <span className="stage-copy">
-                  <span className="stage-title">
-                    <Text value={stage.title} />
-                  </span>
-                  <span className="stage-detail">
-                    <Text value={stage.detail} />
-                  </span>
-                </span>
-                <span className="stage-node" aria-hidden="true" />
-              </li>
-            ))}
-          </ol>
-          <div className="workflow-footer">
-            <span className="workflow-footer-line" aria-hidden="true" />
-            <span>
-              <Text value={lifecycle.footer} />
-            </span>
-          </div>
-        </figure>
+        <CodeWindow />
       </section>
 
       <section className="home-section" aria-labelledby="reasons-title">
@@ -107,6 +90,23 @@ export default function HomePage() {
             />
           ))}
         </ul>
+      </section>
+
+      <section className="home-section" aria-labelledby="stats-title">
+        <SectionHeading id="stats-title" eyebrow={stats.eyebrow} title={stats.title} intro={stats.intro} />
+        <ul className="stat-grid">
+          {stats.items.map((item) => (
+            <StatCard
+              key={item.id}
+              value={statValues[item.id]}
+              label={item.label}
+              description={item.description}
+            />
+          ))}
+        </ul>
+        <p className="section-note stat-note">
+          <Text value={stats.note} />
+        </p>
       </section>
 
       <section className="home-section" aria-labelledby="technologies-title">

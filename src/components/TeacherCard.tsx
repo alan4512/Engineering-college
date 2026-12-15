@@ -1,6 +1,7 @@
 import type { Teacher } from '../data/teachers'
 import type { LText, Localized } from '../i18n/localize'
 import { useMessages } from '../i18n/messages'
+import { assetUrl } from '../utils/assetUrl'
 import Heading, { type HeadingLevel } from './Heading'
 import Text from './Text'
 
@@ -27,7 +28,7 @@ export default function TeacherCard({ teacher, headingLevel = 2 }: TeacherCardPr
     <li className="teacher-card">
       <img
         className="teacher-photo"
-        src={teacher.photo}
+        src={assetUrl(teacher.photo)}
         alt={teacher.photoAlt.text}
         lang={teacher.photoAlt.lang}
         width={480}

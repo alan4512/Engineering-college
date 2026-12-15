@@ -10,7 +10,7 @@ export default function Footer() {
     <footer className="site-footer">
       <div className="footer-identity">
         <LocalizedLink className="brand footer-brand" to="/">
-          <span translate="no">Nexora</span>
+          <span translate="no">Engineering College</span>
         </LocalizedLink>
         <p lang={language === 'en' ? undefined : 'en'}>Software Engineering — Engineering College</p>
       </div>
