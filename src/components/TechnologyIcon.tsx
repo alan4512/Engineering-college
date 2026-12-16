@@ -26,6 +26,14 @@ const SHAPES: Record<string, ReactNode> = {
       <path d="M4 6v12c0 1.7 3.6 3 8 3s8-1.3 8-3V6M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3" />
     </>
   ),
+  network: (
+    <>
+      <rect x="9" y="3" width="6" height="5" rx="1" />
+      <rect x="3" y="16" width="6" height="5" rx="1" />
+      <rect x="15" y="16" width="6" height="5" rx="1" />
+      <path d="M12 8v4M6 16v-4h12v4" />
+    </>
+  ),
   tools: <path d="m8 7-5 5 5 5M16 7l5 5-5 5M14 4l-4 16" />,
   design: (
     <>

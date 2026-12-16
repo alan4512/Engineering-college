@@ -72,7 +72,7 @@
     "intro": {
       "eyebrow": "Curriculum",
       "title": "What is studied each year",
-      "lead": "An interactive learning roadmap: choose a year to see its stages and subjects by semester. The official curriculum has not been published yet, so the subject cards are demos marked «Пример» (example)."
+      "lead": "An interactive learning roadmap: choose a year to see its stages and subjects by semester. The official curriculum has not been published yet, so the subject cards in the roadmap are demos marked «Пример» (example)."
     },
     "structure": {
       "eyebrow": "Structure",
@@ -93,6 +93,31 @@
           "id": "subject",
           "title": "Subject",
           "description": "A single course with its own topics, practice and form of assessment."
+        }
+      ]
+    },
+    "subjects": {
+      "eyebrow": "Subjects",
+      "title": "Software Engineering subjects",
+      "intro": "Subjects studied by students of the programme.",
+      "items": [
+        {
+          "id": "java",
+          "icon": "java",
+          "name": "Java Programming",
+          "description": "The Java language, OOP, classes, objects and application development."
+        },
+        {
+          "id": "web",
+          "icon": "browser",
+          "name": "Web Programming",
+          "description": "Building websites and web applications, HTML, CSS, JavaScript and the basics of web development."
+        },
+        {
+          "id": "networks",
+          "icon": "network",
+          "name": "Computer Networks",
+          "description": "Computer networks, network protocols, IP addressing and the principles of data transmission."
         }
       ]
     },

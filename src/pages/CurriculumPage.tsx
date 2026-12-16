@@ -2,6 +2,7 @@ import CurriculumRoadmap from '../components/CurriculumRoadmap'
 import LocalizedLink from '../components/LocalizedLink'
 import PageIntro from '../components/PageIntro'
 import SectionHeading from '../components/SectionHeading'
+import SubjectCard from '../components/SubjectCard'
 import Text from '../components/Text'
 import { getCurriculumYears } from '../data/curriculum'
 import { getPageContent } from '../data/pages'
@@ -42,6 +43,20 @@ export default function CurriculumPage() {
             </li>
           ))}
         </ol>
+      </section>
+
+      <section className="content-section" aria-labelledby="subjects-title">
+        <SectionHeading
+          id="subjects-title"
+          eyebrow={page.subjects.eyebrow}
+          title={page.subjects.title}
+          intro={page.subjects.intro}
+        />
+        <ul className="subject-grid subject-grid-featured">
+          {page.subjects.items.map((subject) => (
+            <SubjectCard key={subject.id} subject={subject} />
+          ))}
+        </ul>
       </section>
 
       <section className="content-section" aria-labelledby="roadmap-title">
